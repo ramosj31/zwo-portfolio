@@ -24,7 +24,7 @@ To ride one, copy the .zwo file into `Documents/Zwift/Workouts/<your Zwift ID>/`
 
 ## About the author
 
-I raced 170 sanctioned events between 2012 and 2020 across road, criterium, cyclocross, mountain bike, XTERRA and SwimRun, including two USA Cycling Mountain Bike National Championships, and took on ultra-endurance events such as the Silver State 508 and 24 Hours in the Old Pueblo. Today I train indoors on Zwift with a Wahoo smart bike and TrainingPeaks, and I build my own structured blocks from FTP, heart rate and recovery data. My career has been in commercial analytics and technical program management in MedTech, which is where the build, validate and audit approach in this repo comes from.
+I raced 170 sanctioned events between 2012 and 2020 across road, criterium, cyclocross, mountain bike, XTERRA and SwimRun, including two USA Cycling Mountain Bike National Championships, and took on ultra-endurance events such as the Silver State 508 and 24 Hours in the Old Pueblo. Today I train indoors on Zwift with a Zwift Ride V2 and a Tacx Neo 2T, synced with TrainingPeaks, and I build my own structured blocks from FTP, heart rate and recovery data. My career has been in commercial analytics and technical program management in MedTech, which is where the build, validate and audit approach in this repo comes from.
 
 ## Credits and disclosure
 
