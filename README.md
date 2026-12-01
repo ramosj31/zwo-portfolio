@@ -24,7 +24,7 @@ To ride one, copy the .zwo file into `Documents/Zwift/Workouts/<your Zwift ID>/`
 
 ## About the author
 
-[Jose: two or three sentences in your own words: your racing background, how you learned structured training, and why you build your own blocks.]
+I raced 170 sanctioned events between 2012 and 2020 across road, criterium, cyclocross, mountain bike, XTERRA and SwimRun, including two USA Cycling Mountain Bike National Championships. Today I train indoors on Zwift with a Wahoo smart bike and TrainingPeaks, and I build my own structured blocks from FTP, heart rate and recovery data. My career has been in commercial analytics and technical program management in MedTech, which is where the build, validate and audit approach in this repo comes from.
 
 ## Credits and disclosure
 
