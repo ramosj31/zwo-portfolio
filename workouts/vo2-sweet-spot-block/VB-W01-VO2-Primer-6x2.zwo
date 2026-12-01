@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Jose L. Laureano Ramos</author>
+  <name>VB-W01 VO2 Primer 6x2</name>
+  <description>Week 1 VO2 primer - 6x2min @110-115% FTP with equal recovery. Focus on smooth high-cadence breathing.</description>
+  <sportType>bike</sportType>
+  <tags>
+    <tag name="VB"/>
+    <tag name="W01"/>
+  </tags>
+  <workout>
+    <SteadyState Duration="600" Power="0.60" Cadence="90"/>
+    <IntervalsT Repeat="6" OnDuration="120" OffDuration="120" OnPower="1.12" OffPower="0.55" Cadence="98"/>
+    <SteadyState Duration="600" Power="0.55" Cadence="85"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Jose L. Laureano Ramos</author>
+  <name>FF-W01-Wed Strength Endurance 20min</name>
+  <description>Functional fitness Zwift Club. Week 1/12. Wed: Strength Endurance. FTP-scaled structured session. Includes warmup and cooldown. Ride within your ability; reduce intensity if needed. Cycling complements, not replaces, resistance training.</description>
+  <sportType>bike</sportType>
+  <tags>
+    <tag name="FF"/>
+    <tag name="W01"/>
+  </tags>
+  <workout>
+    <SteadyState Duration="300" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="345" Power="0.80" Cadence="78"/>
+    <SteadyState Duration="90" Power="0.50" Cadence="85"/>
+    <SteadyState Duration="345" Power="0.80" Cadence="78"/>
+    <SteadyState Duration="120" Power="0.50" Cadence="85"/>
+  </workout>
+</workout_file>

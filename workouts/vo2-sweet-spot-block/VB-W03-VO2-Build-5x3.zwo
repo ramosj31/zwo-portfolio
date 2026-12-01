@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Jose L. Laureano Ramos</author>
+  <name>VB-W03 VO2 Build 5x3</name>
+  <description>Week 3 VO2 build - 5x3min @ 108-112% FTP with equal recovery. High-cadence focus.</description>
+  <sportType>bike</sportType>
+  <tags>
+    <tag name="VB"/>
+    <tag name="W03"/>
+  </tags>
+  <workout>
+    <SteadyState Duration="600" Power="0.60" Cadence="90"/>
+    <IntervalsT Repeat="5" OnDuration="180" OffDuration="180" OnPower="1.10" OffPower="0.55" Cadence="98"/>
+    <SteadyState Duration="600" Power="0.55" Cadence="85"/>
+  </workout>
+</workout_file>

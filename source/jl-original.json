@@ -1,0 +1,63 @@
+{
+  "author": "Jose L. Laureano Ramos",
+  "programs": [
+    {
+      "id": "VB",
+      "folder": "vo2-sweet-spot-block",
+      "title": "VO2 and Sweet Spot Block",
+      "notes": "Three-week progressive block. Week 1 and 2 repeat a fixed structure with small intensity steps; Week 3 shifts to longer VO2 work plus metabolic sessions.",
+      "workouts": [
+        {"week": 1, "name": "Endurance w Tempo Bursts", "tp_name": "W01 - Endurance w Tempo Bursts",
+         "description": "Week 1 Endurance - steady Z2/low Z3 with 4x 30s high-cadence bursts to keep neuromuscular system awake.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 4, 570, 0.75, 88, 30, 0.75, null], ["steady", 300, 0.55, 85]]},
+        {"week": 1, "name": "Sweet Spot Strength 3x10", "tp_name": "W01 - Sweet Spot Strength 3x10",
+         "description": "Week 1 Sweet Spot - 3x10min @ 88-92% FTP, 75-85 rpm. Low-cadence strength endurance.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 3, 30, 0.80, 100, 30, 0.60, null], ["intervals", 3, 600, 0.90, 80, 180, 0.55, null], ["steady", 480, 0.55, 85]]},
+        {"week": 1, "name": "VO2 Primer 6x2", "tp_name": "W01 - VO2 Primer 6x2",
+         "description": "Week 1 VO2 primer - 6x2min @110-115% FTP with equal recovery. Focus on smooth high-cadence breathing.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 6, 120, 1.12, 98, 120, 0.55, null], ["steady", 600, 0.55, 85]]},
+        {"week": 2, "name": "Endurance w Tempo Bursts", "tp_name": "W02 - Endurance w Tempo Bursts",
+         "description": "Week 2 Endurance - same pattern as Week 1. Stay relaxed, build time @ 70-78% FTP.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 4, 570, 0.76, 88, 30, 0.76, null], ["steady", 300, 0.55, 85]]},
+        {"week": 2, "name": "Sweet Spot Strength 3x10", "tp_name": "W02 - Sweet Spot Strength 3x10",
+         "description": "Week 2 Sweet Spot - 3x10min @ ~90% FTP, 75-85 rpm. Slight progression from Week 1.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 3, 30, 0.82, 100, 30, 0.60, null], ["intervals", 3, 600, 0.91, 80, 180, 0.55, null], ["steady", 480, 0.55, 85]]},
+        {"week": 2, "name": "VO2 Primer 6x2", "tp_name": "W02 - VO2 Primer 6x2",
+         "description": "Week 2 VO2 primer - same structure as Week 1. Optionally add 3-5W if last week felt easy.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 6, 120, 1.13, 98, 120, 0.55, null], ["steady", 600, 0.55, 85]]},
+        {"week": 3, "name": "LowGlycogen Tempo 3x12", "tp_name": "W03 - LowGlycogen Tempo 3x12",
+         "description": "3x12min @80-85% FTP, low cadence. Fat-loss focused.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 3, 720, 0.84, 80, 180, 0.55, null], ["steady", 600, 0.55, 85]]},
+        {"week": 3, "name": "MinEffective 7x1", "tp_name": "W03 - MinEffective 7x1",
+         "description": "7x1min @105-110% FTP. Minimal effective intensity.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 7, 60, 1.08, 98, 120, 0.55, null], ["steady", 600, 0.55, 85]]},
+        {"week": 3, "name": "VO2 Build 5x3", "tp_name": "W03 - VO2 Build 5x3",
+         "description": "Week 3 VO2 build - 5x3min @ 108-112% FTP with equal recovery. High-cadence focus.",
+         "steps": [["steady", 600, 0.60, 90], ["intervals", 5, 180, 1.10, 98, 180, 0.55, null], ["steady", 600, 0.55, 85]]},
+        {"week": 3, "name": "Z2 FatOx 85min", "tp_name": "W03 - Z2 FatOx 85min",
+         "description": "85min Z2 fat oxidation ride.",
+         "steps": [["steady", 600, 0.60, 90], ["steady", 4500, 0.70, 90], ["steady", 300, 0.55, 85]]}
+      ]
+    },
+    {
+      "id": "FF",
+      "folder": "functional-fitness-club",
+      "title": "Functional Fitness Zwift Club, 12-week program (Week 1)",
+      "notes": "Short FTP-scaled club sessions designed to complement resistance training. Week 1 of 12.",
+      "workouts": [
+        {"week": 1, "day": "Tue", "name": "Aerobic Foundation 20min", "tp_name": "W01 Tue Aerobic Foundation 20min",
+         "description": "Functional fitness Zwift Club. Week 1/12. Tue: Aerobic Foundation. FTP-scaled structured session. Includes warmup and cooldown. Ride within your ability; reduce intensity if needed. Cycling complements, not replaces, resistance training.",
+         "steps": [["steady", 300, 0.55, 85], ["steady", 780, 0.68, 85], ["steady", 120, 0.50, 85]]},
+        {"week": 1, "day": "Wed", "name": "Strength Endurance 20min", "tp_name": "W01 Wed Strength Endurance 20min",
+         "description": "Functional fitness Zwift Club. Week 1/12. Wed: Strength Endurance. FTP-scaled structured session. Includes warmup and cooldown. Ride within your ability; reduce intensity if needed. Cycling complements, not replaces, resistance training.",
+         "steps": [["steady", 300, 0.55, 85], ["steady", 345, 0.80, 78], ["steady", 90, 0.50, 85], ["steady", 345, 0.80, 78], ["steady", 120, 0.50, 85]]},
+        {"week": 1, "day": "Thu", "name": "HIIT Express 20min", "tp_name": "W01 Thu HIIT Express 20min",
+         "description": "Functional fitness Zwift Club. Week 1/12. Thu: HIIT Express. FTP-scaled structured session. Includes warmup and cooldown. Ride within your ability; reduce intensity if needed. Cycling complements, not replaces, resistance training.",
+         "steps": [["steady", 420, 0.55, 90], ["intervals", 5, 30, 1.10, 95, 102, 0.50, 85], ["steady", 120, 0.50, 85]]},
+        {"week": 1, "day": "Sat", "name": "Weekend Endurance 40min", "tp_name": "W01 Sat Weekend Endurance 40min",
+         "description": "Functional fitness Zwift Club. Week 1/12. Sat: Weekend Endurance. FTP-scaled structured session. Includes warmup and cooldown. Ride within your ability; reduce intensity if needed. Cycling complements, not replaces, resistance training.",
+         "steps": [["steady", 480, 0.55, 85], ["steady", 1620, 0.68, 85], ["steady", 300, 0.50, 85]]}
+      ]
+    }
+  ]
+}

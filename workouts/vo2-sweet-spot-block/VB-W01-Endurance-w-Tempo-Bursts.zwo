@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Jose L. Laureano Ramos</author>
+  <name>VB-W01 Endurance w Tempo Bursts</name>
+  <description>Week 1 Endurance - steady Z2/low Z3 with 4x 30s high-cadence bursts to keep neuromuscular system awake.</description>
+  <sportType>bike</sportType>
+  <tags>
+    <tag name="VB"/>
+    <tag name="W01"/>
+  </tags>
+  <workout>
+    <SteadyState Duration="600" Power="0.60" Cadence="90"/>
+    <IntervalsT Repeat="4" OnDuration="570" OffDuration="30" OnPower="0.75" OffPower="0.75" Cadence="88"/>
+    <SteadyState Duration="300" Power="0.55" Cadence="85"/>
+  </workout>
+</workout_file>
